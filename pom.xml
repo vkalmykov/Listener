@@ -14,7 +14,7 @@
         <activemq.version>5.15.9</activemq.version>
         <lombok.version>1.18.4</lombok.version>
         <slf4j.version>1.7.26</slf4j.version>
-        <jasperreports.version>6.8.1</jasperreports.version>
+        <jasperreports.version>7.0.4</jasperreports.version>
         <slf4j-simple.version>1.7.26</slf4j-simple.version>
     </properties>
     <dependencies>
